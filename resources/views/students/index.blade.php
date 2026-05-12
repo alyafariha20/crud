@@ -23,18 +23,16 @@
                 <table class="w-full mt-4 border">
                     <thead class="bg-gray-100">
                         <tr>
-                            <th class="p-3 text-left">NIM</th>
                             <th class="p-3 text-left">Nama</th>
-                            <th class="p-3 text-left">Email</th>
+                            <th class="p-3 text-left">Prodi</th>
                             <th class="p-3 text-left">Aksi</th>
                         </tr>
                     </thead>
                     <tbody>
                         @foreach($students as $student)
                         <tr class="border-t">
-                            <td class="p-3">{{ $student->nim }}</td>
                             <td class="p-3">{{ $student->name }}</td>
-                            <td class="p-3">{{ $student->email }}</td>
+                            <td class="p-3">{{ $student->prodi }}</td>
                             <td class="p-3">
                                 <a href="{{ route('students.edit', $student->id) }}" 
                                    class="bg-yellow-500 text-white px-3 py-1 rounded">Edit</a>
